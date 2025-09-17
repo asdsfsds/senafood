@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SENA FOOD - Alimenta tu día</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="main-header">
+        <div class="container">
+            <a href="index.html" class="logo">SENA FOOD</a>
+            <div class="header-right">
+                <a href="carrito.html" class="cart-icon">🛒<span class="cart-count">0</span></a>
+                <a href="login.html" class="btn btn-secondary">Ingresar</a>
+                <button class="hamburger-menu" id="hamburger-menu">☰</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navegación -->
+    <nav class="main-nav" id="main-nav">
+        <div class="container">
+            <ul>
+                <li><a href="index.html" class="active">Inicio</a></li>
+                <li><a href="nosotros.html">Nosotros</a></li>
+                <li><a href="menu.html">Menú</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+            <div class="search-and-login">
+                <div class="search-bar">
+                    <input type="text" placeholder="Buscar...">
+                    <button>🔍</button>
+                </div>
+                <a href="login.html" class="btn btn-primary nav-login-btn">Login</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container hero-content">
+                <div class="hero-text">
+                    <h1>SENA FOOD alimenta tu día</h1>
+                    <p>La mejor comida, preparada por los mejores aprendices. Calidad y sabor en cada plato.</p>
+                    <a href="menu.html" class="btn btn-primary">Ver Menú</a>
+                </div>
+                <div class="hero-image">
+                    <img src="https://via.placeholder.com/450x450" alt="Ilustración de un chef sonriente">
+                    <div class="price-bubble price-bubble-1">$8.5k</div>
+                    <div class="price-bubble price-bubble-2">$12k</div>
+                    <div class="price-bubble price-bubble-3">$15k</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Comienza tu orden -->
+        <section class="order-start">
+            <div class="container">
+                <h2>Comienza tu orden</h2>
+                <div class="order-options">
+                    <div class="order-option">
+                        <img src="https://via.placeholder.com/100" alt="Ícono de domicilio">
+                        <h3>Pide a Domicilio</h3>
+                        <p>Recibe tu comida favorita en la puerta de tu casa.</p>
+                    </div>
+                    <div class="order-option">
+                        <img src="https://via.placeholder.com/100" alt="Ícono de recoger">
+                        <h3>Recoge en Tienda</h3>
+                        <p>Haz tu pedido y recógelo en tu centro más cercano.</p>
+                    </div>
+                    <div class="order-option">
+                        <img src="https://via.placeholder.com/100" alt="Ícono de catering">
+                        <h3>Catering</h3>
+                        <p>Llevamos el sabor de SENA FOOD a tus eventos.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Especiales -->
+        <section class="specials">
+            <div class="container">
+                <h2>Especiales ✨</h2>
+                <div class="specials-grid">
+                    <div class="special-card">
+                        <img src="https://via.placeholder.com/300x200" alt="Plato especial 1">
+                        <h3>Bandeja Paisa SENA</h3>
+                        <p>Una versión única de nuestro plato insignia.</p>
+                        <span class="price">$18.000</span>
+                        <a href="menu.html" class="btn btn-secondary">Ordenar</a>
+                    </div>
+                    <div class="special-card">
+                        <img src="https://via.placeholder.com/300x200" alt="Plato especial 2">
+                        <h3>Ajiaco Santafereño</h3>
+                        <p>El sabor de la tradición en un solo plato.</p>
+                        <span class="price">$15.000</span>
+                        <a href="menu.html" class="btn btn-secondary">Ordenar</a>
+                    </div>
+                    <div class="special-card">
+                        <img src="https://via.placeholder.com/300x200" alt="Plato especial 3">
+                        <h3>Pescado Frito con Patacón</h3>
+                        <p>La costa en tu mesa, fresco y crujiente.</p>
+                        <span class="price">$22.000</span>
+                        <a href="menu.html" class="btn btn-secondary">Ordenar</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Centros de Formación -->
+        <section class="training-centers">
+            <div class="container">
+                <h2>Nuestros Centros de Formación</h2>
+                <p>Encuentra el SENA FOOD más cercano a ti.</p>
+                <div class="map-placeholder">
+                    <img src="https://via.placeholder.com/800x400" alt="Mapa de centros de formación">
+                </div>
+            </div>
+        </section>
+
+        <!-- Aplicación Móvil -->
+        <section class="mobile-app">
+            <div class="container">
+                <div class="app-image">
+                    <img src="https://via.placeholder.com/300x600" alt="Vista de la aplicación móvil de SENA FOOD">
+                </div>
+                <div class="app-text">
+                    <h2>Lleva a SENA FOOD contigo</h2>
+                    <p>Descarga nuestra aplicación y ordena desde cualquier lugar. Disfruta de promociones exclusivas y acumula puntos con cada pedido.</p>
+                    <div class="app-buttons">
+                        <a href="#" class="app-button"><img src="https://via.placeholder.com/150x50?text=Google+Play" alt="Google Play"></a>
+                        <a href="#" class="app-button"><img src="https://via.placeholder.com/150x50?text=App+Store" alt="App Store"></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Lo que está pasando -->
+        <section class="blog-section">
+            <div class="container">
+                <h2>Lo que está pasando</h2>
+                <div class="blog-grid">
+                    <article class="blog-post">
+                        <img src="https://via.placeholder.com/350x200" alt="Noticia 1">
+                        <h3>Nuevas alianzas con agricultores locales</h3>
+                        <p>Estamos orgullosos de apoyar a nuestra comunidad...</p>
+                        <a href="#">Leer más</a>
+                    </article>
+                    <article class="blog-post">
+                        <img src="https://via.placeholder.com/350x200" alt="Noticia 2">
+                        <h3>Graduación de la promoción 2024 de chefs</h3>
+                        <p>Celebramos el talento de nuestros nuevos profesionales...</p>
+                        <a href="#">Leer más</a>
+                    </article>
+                    <article class="blog-post">
+                        <img src="https://via.placeholder.com/350x200" alt="Noticia 3">
+                        <h3>SENA FOOD gana premio a la innovación</h3>
+                        <p>Nuestro modelo de formación y gastronomía es reconocido...</p>
+                        <a href="#">Leer más</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Calidad de punta -->
+        <section class="quality-section">
+            <div class="container">
+                <div class="quality-text">
+                    <h2>Calidad de punta a punta</h2>
+                    <p>Desde la selección de los ingredientes más frescos hasta la preparación por parte de nuestros talentosos aprendices, garantizamos una experiencia culinaria excepcional. Cada plato es un reflejo de nuestro compromiso con la calidad y la formación.</p>
+                </div>
+                <div class="quality-image">
+                    <img src="https://via.placeholder.com/400" alt="Ingredientes frescos y de calidad">
+                </div>
+            </div>
+        </section>
+
+        <!-- Métricas y logros -->
+        <section class="metrics">
+            <div class="container">
+                <h2>Métricas y logros</h2>
+                <div class="metrics-grid">
+                    <div class="metric-item">
+                        <span class="metric-number" data-target="15000">+</span>
+                        <p>Platos servidos al mes</p>
+                    </div>
+                    <div class="metric-item">
+                        <span class="metric-number" data-target="500">+</span>
+                        <p>Aprendices graduados</p>
+                    </div>
+                    <div class="metric-item">
+                        <span class="metric-number" data-target="35"></span>
+                        <p>Centros de formación</p>
+                    </div>
+                    <div class="metric-item">
+                        <span class="metric-number" data-target="98">%</span>
+                        <p>De satisfacción</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- About -->
+                <div class="footer-column">
+                    <h3>SENA FOOD</h3>
+                    <p>Formando a los mejores para alimentar el futuro de Colombia.</p>
+                </div>
+                <!-- Links -->
+                <div class="footer-column">
+                    <h3>Enlaces Rápidos</h3>
+                    <ul>
+                        <li><a href="nosotros.html">Nosotros</a></li>
+                        <li><a href="menu.html">Menú</a></li>
+                        <li><a href="contacto.html">Contacto</a></li>
+                        <li><a href="#">Política de Privacidad</a></li>
+                    </ul>
+                </div>
+                <!-- Social -->
+                <div class="footer-column">
+                    <h3>Síguenos</h3>
+                    <div class="social-icons">
+                        <a href="#">FB</a>
+                        <a href="#">IG</a>
+                        <a href="#">TW</a>
+                    </div>
+                </div>
+                <!-- Newsletter -->
+                <div class="footer-column">
+                    <h3>Newsletter</h3>
+                    <p>Recibe promociones y noticias.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Tu correo electrónico">
+                        <button type="submit" class="btn btn-primary">Suscribirse</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 SENA FOOD. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

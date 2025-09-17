@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menú - SENA FOOD</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="main-header">
+        <div class="container">
+            <a href="index.html" class="logo">SENA FOOD</a>
+            <div class="header-right">
+                <a href="carrito.html" class="cart-icon">🛒<span class="cart-count">3</span></a>
+                <a href="login.html" class="btn btn-secondary">Ingresar</a>
+                <button class="hamburger-menu" id="hamburger-menu">☰</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navegación -->
+    <nav class="main-nav" id="main-nav">
+        <div class="container">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="nosotros.html">Nosotros</a></li>
+                <li><a href="menu.html" class="active">Menú</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+            <div class="search-and-login">
+                <div class="search-bar">
+                    <input type="text" placeholder="Buscar en el menú...">
+                    <button>🔍</button>
+                </div>
+                <a href="login.html" class="btn btn-primary nav-login-btn">Login</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="menu-page">
+        <section>
+            <div class="container">
+                <aside class="filters">
+                    <h3>Filtros</h3>
+                    <div class="filter-group">
+                        <h4>Categorías</h4>
+                        <ul>
+                            <li><a href="#">Entradas</a></li>
+                            <li><a href="#">Platos Fuertes</a></li>
+                            <li><a href="#">Postres</a></li>
+                            <li><a href="#">Bebidas</a></li>
+                            <li><a href="#">Especiales del Chef</a></li>
+                        </ul>
+                    </div>
+                    <div class="filter-group">
+                        <h4>Precio</h4>
+                        <input type="range" min="5000" max="50000" step="1000">
+                    </div>
+                     <div class="filter-group">
+                        <h4>Dietas</h4>
+                        <ul>
+                            <li><input type="checkbox" id="veg"> <label for="veg">Vegetariano</label></li>
+                            <li><input type="checkbox" id="gluten-free"> <label for="gluten-free">Sin Gluten</label></li>
+                        </ul>
+                    </div>
+                </aside>
+
+                <div class="product-gallery">
+                    <h2>Nuestro Menú</h2>
+                    <div class="specials-grid">
+                        <!-- Producto 1 -->
+                        <div class="special-card">
+                            <img src="https://via.placeholder.com/300x200?text=Bandeja+Paisa" alt="Bandeja Paisa">
+                            <h3>Bandeja Paisa SENA</h3>
+                            <p>La tradición antioqueña en su máxima expresión.</p>
+                            <span class="price">$18.000</span>
+                            <a href="carrito.html" class="btn btn-secondary">Ordenar</a>
+                        </div>
+                        <!-- Producto 2 -->
+                        <div class="special-card">
+                            <img src="https://via.placeholder.com/300x200?text=Ajiaco" alt="Ajiaco">
+                            <h3>Ajiaco Santafereño</h3>
+                            <p>Pollo, tres tipos de papa, mazorca y alcaparras.</p>
+                            <span class="price">$15.000</span>
+                            <a href="carrito.html" class="btn btn-secondary">Ordenar</a>
+                        </div>
+                        <!-- Producto 3 -->
+                        <div class="special-card">
+                            <img src="https://via.placeholder.com/300x200?text=Pescado+Frito" alt="Pescado Frito">
+                            <h3>Pescado Frito</h3>
+                            <p>Con patacón, arroz con coco y ensalada fresca.</p>
+                            <span class="price">$22.000</span>
+                            <a href="carrito.html" class="btn btn-secondary">Ordenar</a>
+                        </div>
+                        <!-- Producto 4 -->
+                        <div class="special-card">
+                            <img src="https://via.placeholder.com/300x200?text=Sancocho" alt="Sancocho">
+                            <h3>Sancocho de Gallina</h3>
+                            <p>El remedio para el alma, hecho a fuego lento.</p>
+                            <span class="price">$16.000</span>
+                            <a href="carrito.html" class="btn btn-secondary">Ordenar</a>
+                        </div>
+                        <!-- Producto 5 -->
+                        <div class="special-card">
+                            <img src="https://via.placeholder.com/300x200?text=Postre+de+Natas" alt="Postre de Natas">
+                            <h3>Postre de Natas</h3>
+                            <p>Dulce y cremoso, el final perfecto.</p>
+                            <span class="price">$8.000</span>
+                            <a href="carrito.html" class="btn btn-secondary">Ordenar</a>
+                        </div>
+                        <!-- Producto 6 -->
+                        <div class="special-card">
+                            <img src="https://via.placeholder.com/300x200?text=Limonada" alt="Limonada de Coco">
+                            <h3>Limonada de Coco</h3>
+                            <p>Refrescante y exótica, directo de la costa.</p>
+                            <span class="price">$7.000</span>
+                            <a href="carrito.html" class="btn btn-secondary">Ordenar</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+                 <div class="footer-column">
+                    <h3>SENA FOOD</h3>
+                    <p>Formando a los mejores para alimentar el futuro de Colombia.</p>
+                </div>
+                <div class="footer-column">
+                    <h3>Enlaces Rápidos</h3>
+                    <ul>
+                        <li><a href="nosotros.html">Nosotros</a></li>
+                        <li><a href="menu.html">Menú</a></li>
+                        <li><a href="contacto.html">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Síguenos</h3>
+                    <div class="social-icons">
+                        <a href="#">FB</a>
+                        <a href="#">IG</a>
+                        <a href="#">TW</a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Newsletter</h3>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Tu correo electrónico">
+                        <button type="submit" class="btn btn-primary">Suscribirse</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 SENA FOOD. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
